@@ -1,0 +1,493 @@
+*{
+    margin: 0;
+    padding: 0; 
+}
+@font-face {
+    font-family: Rubik-Regular;
+    src: url(../fonts/Rubik-Regular.ttf);
+}
+
+@font-face {
+    font-family: Rubik-Medium;
+    src: url(../fonts/Rubik-Medium.ttf);
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: Rubik-Regular, Arial, sans-serif;
+    color: #333333;
+}
+
+img {
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+
+.header{
+    height: 40px;
+    /* background-color: darkkhaki; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 32px;
+}
+
+.header__logo{
+    display: flex;
+    align-items: center;
+}
+
+.header__logo-p{
+    color: #333333;
+    font-size: 20px;
+    font-family: Rubik-Medium;
+    margin-left: 11.88px;
+}
+
+.header__search-txt{
+    width: 320px;
+    height: 25px;
+    border: none;
+    border-bottom: 1px solid #333333;
+    font-family: Rubik-Medium;
+    font-size: 16px;
+    color: #333333;
+}
+
+.header__search-txt::placeholder{
+    font-family: Rubik-Regular;
+    font-size: 16px;
+    color: #828282;
+}
+
+.header__search-txt:focus{
+    outline: none;
+}
+
+.header__search-btn{
+    background: none;
+    border: none;
+    color: #E5261E;
+    font-family: Rubik-Medium;
+    font-size: 16px;
+    margin-left: 32px;
+}
+
+.header__auth-btn{
+    width: 113px;
+    height: 38px;
+    background-color: #E5261E;
+    border-radius: 4px;
+    border: none;
+    font-family: Rubik-Medium;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.header__auth-btn:hover{
+    background-color: #CC221B;
+}
+
+
+.login-button {
+    width: 113px;
+    height: 38px;
+    background-color: #E5261E;
+    border-radius: 4px;
+    border: none;
+    font-family: Rubik-Medium;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-button:hover {
+    background-color: #CC221B;
+}
+
+
+.nav {
+    width: 311px;
+    margin: 44px auto 32px;
+    height: 42px;
+}
+
+.menu {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu a {
+    color: #333333;
+    font-size: 28px;
+    font-family: Rubik-Medium;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #E5261E;
+    border-bottom: 2px solid #E5261E;
+    padding-bottom: 9px;
+}
+
+.menu .active {
+    color: #E5261E;
+    border-bottom: 2px solid #E5261E;
+    padding-bottom: 9px;
+}
+
+
+.channels {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 15px 25px;
+}
+
+.channel {
+    width: 100%;
+    min-height: 85px;
+    background-color: #f1f1f1;
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    padding: 12px 20px;
+    border-radius: 2px;
+}
+
+.channel-logo {
+    width: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.channel-logo img {
+    max-width: 65px;
+    max-height: 45px;
+}
+
+.channel-program {
+    flex: 1;
+    padding-left: 10px;
+    min-width: 0;
+}
+
+.channel-program h3 {
+    font-family: Rubik-Medium;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.channel-program p {
+    font-family: Rubik-Regular;
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: #555555;
+    line-height: 1.4;
+}
+
+.channel-program span {
+    color: #E5261E;
+}
+
+
+.footer{
+    background-color: #f2f2f2;
+    margin-top: 72px;
+}
+
+.footer-container{
+    height: 120px;
+    display: flex;
+    align-items: center;
+}
+
+.footer-info{
+    margin-left: 39.98px;
+}
+
+.footer-info__p{
+    font-family: Rubik-Regular;
+    font-size: 16px;
+    color: #333333;
+}
+
+.footer-info__a{
+    color: #1F4766;
+    font-family: Rubik-Medium;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.footer-info__p:nth-child(2){
+    margin: 6px 0 10px 0;
+}
+#login-toggle {
+    display: none;
+}
+
+.login-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#login-toggle:checked ~ .login-overlay {
+    display: flex;
+}
+
+.login-window {
+    width: 320px;
+    min-height: 380px;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    position: relative;
+}
+
+.close-window {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 28px;
+    color: #666666;
+    cursor: pointer;
+}
+
+.close-window::before {
+    content: "×";
+}
+
+.login-window h2 {
+    font-family: Rubik-Medium;
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #333333;
+}
+
+.login-window form > input {
+    font-family: Rubik-Regular;
+    width: 100%;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    border: none;
+    border-bottom: 1px solid #999999;
+    outline: none;
+    font-size: 16px;
+}
+
+.remember {
+    font-family: Rubik-Regular;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.login-window button {
+    margin-top: 60px;
+    background: #E5261E;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: Rubik-Regular;
+}
+
+.login-window button:hover {
+    background-color: #CC221B;
+}
+
+
+
+
+@media screen and (max-width: 600px) {
+    * {
+        box-sizing: border-box;
+    }
+
+    .container {
+        width: calc(100% - 30px);
+        max-width: 350px;
+        padding: 0 10px;
+        margin: 0 auto;
+    }
+
+    .header {
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 60px;
+        grid-template-areas:
+            "logo logo"
+            "search search"
+            ". login";
+        gap: 12px 8px;
+        align-items: center;
+    }
+
+    .header__logo {
+        grid-area: logo;
+        justify-content: center;
+    }
+
+    .header__logo-p {
+        font-size: 20px;
+    }
+
+    .header__search {
+        grid-area: search;
+        width: 100%;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 60px;
+        gap: 8px;
+        align-items: center;
+    }
+
+    .header__search-txt {
+        width: 100%;
+        min-width: 0;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    .header__search-btn {
+        width: 60px;
+        height: 30px;
+        margin: 0;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .header__auth-vh {
+        grid-area: login;
+        width: 60px;
+        height: 30px;
+        margin: 0;
+    }
+
+    .login-button {
+        display: flex;
+        width: 60px;
+        height: 30px;
+        justify-content: center;
+        align-items: center;
+        background-color: #E5261E;
+        color: white;
+        border-radius: 4px;
+        font-size: 14px;
+    }
+    .channels {
+        width: 100%;
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 15px 25px;
+    }
+
+    .nav {
+        width: 100%;
+        height: auto;
+        margin: 30px auto 30px;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .menu a {
+        font-size: 22px;
+        white-space: nowrap;
+    }
+
+    .channel {
+        width: 100%;
+        padding: 12px 10px;
+        gap: 10px;
+    }
+
+    .channel-logo {
+        width: 70px;
+        flex-shrink: 0;
+    }
+
+    .channel-program {
+        padding-left: 0;
+        min-width: 0;
+    }
+
+    .channel-program p {
+        overflow-wrap: anywhere;
+    }
+
+    .footer {
+        width: 100vw;
+        max-width: none;
+        margin: 30px 0 0;
+        margin-left: calc(50% - 50vw);
+        padding: 20px 15px;
+        background-color: #f2f2f2;
+        border: none;
+        outline: none;
+        box-shadow: none;
+    }
+
+    .footer-container {
+        width: 100%;
+        max-width: 1180px;
+        height: auto;
+        min-height: 100px;
+        margin: 0 auto;
+        padding: 0;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .footer-info {
+        min-width: 0;
+        margin-left: 0;
+    }
+
+    .footer-info p {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+}
